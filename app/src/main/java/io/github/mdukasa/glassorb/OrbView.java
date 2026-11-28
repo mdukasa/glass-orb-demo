@@ -49,7 +49,8 @@ public class OrbView extends View {
         @Override public void run() {
             if (!running) return;
             long now = SystemClock.uptimeMillis();
-            angle = (angle + 360f * (now - lastTick) / TURN_MS) % 360f;
+            // Decreasing angles: the ring turns counterclockwise.
+            angle = (angle - 360f * (now - lastTick) / TURN_MS + 360f) % 360f;
             lastTick = now;
             invalidate();
             postDelayed(this, FRAME_MS);
