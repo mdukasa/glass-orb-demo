@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ shows a splash screen with the app icon. Given a plain (non-adaptive) icon, it puts it
+         on a white tile, so supply the orb directly on a black background instead. splash_icon.png is a
+         frame of docs/orb.webp, sized to fit the circle the system masks the icon to. -->
+    <style name="AppTheme" parent="android:Theme.Black.NoTitleBar">
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_icon</item>
+        <item name="android:windowSplashScreenBackground">#ff000000</item>
+    </style>
+</resources>
