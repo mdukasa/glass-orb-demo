@@ -4,7 +4,7 @@
 
 <h1 align="center">Glass Orb</h1>
 
-A skeuomorphic spinning orb for Android: a green glass orb inside a slowly turning ring of glass
+A stunning skeuomorphic spinning orb for Android: a green glass orb inside a slowly turning ring of glass
 segments. It's a nod to the spinning orb on [LocalSend](https://localsend.org)'s receive screen, made
 for [LocalSend Legacy](https://github.com/mdukasa/localsend-legacy).
 
